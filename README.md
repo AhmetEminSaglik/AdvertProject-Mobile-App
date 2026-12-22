@@ -1,123 +1,61 @@
-# Mobil Advert App Project
--  I shared just my android screenshots. I coded with Java and I coded web service with nodejs. And I got a little help from my college friend  <a href ="https://github.com/necatichdar"> @Necati Çuhadar </a>
-about web service. 
+# Advert App
 
+An Android app where users share adverts with a photo, and see the adverts and contact details of others. This is a university project. I wrote the Android app in Java and the web service in Node.js, with some help on the web service from my friend [Necati Çuhadar](https://github.com/necatichdar).
 
-<br> 
+<img src="images/5.png" alt="Home page with all adverts" width="300">
 
-![Login page](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/1.png) 
-- Sign up page.
-<hr>
-<br>
+## Features
 
-<br>
+- Sign up, log in and update your profile
+- Share, update and list your adverts
+- Home page with the adverts of all users
+- Advert page with the owner's contact details
 
-![login page](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/2.png) 
-- Login page
-<hr>
-<br>
+## Technologies
 
-<br>
+- **Mobile:** Java, Android SDK, Volley, Picasso
+- **Backend:** Node.js, Express, Sequelize, MySQL
 
-![My advert Page/ new Advert Page ](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/3.png) 
-- New Advert page where user can share advert.
-<hr>
-<br>
+## Run
 
-<br>
+You need Node.js, MySQL and Android Studio.
 
-![My advert Page](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/4.png) 
-- User's advert page where users all shared adverts display.
-<hr>
-<br>
+1. Clone the project and create an empty MySQL database named `advertproject`:
 
-<br>
+   ```
+   git clone https://github.com/AhmetEminSaglik/AdvertProject-Mobile-App.git
+   ```
 
-![5.png](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/5.png) 
-- Home page which display all shared adverts. 
-<hr>
-<br>
+2. Write your MySQL username and password in `nodejs-api/app/config/db.config.js`.
 
-<br>
+3. Start the web service. It creates the tables and runs on port 3000. The repo has no `package.json`, so install the packages by name:
 
-![profil](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/6.png) 
-- Profil page.
-<hr>
-<br>
+   ```
+   cd AdvertProject-Mobile-App/nodejs-api
+   npm init -y
+   npm install express cors sequelize mysql2 express-validator dotenv
+   node index.js
+   ```
 
-<br>
+4. Open `androidStudio` in Android Studio and run it on an emulator. The app connects to `10.0.2.2:3000`, which is your computer.
 
-![7.png](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/7.png) 
-- Update profil page.
-<hr>
-<br>
+## Screenshots
 
-<br>
+<table>
+<tr><td width="50%"><img src="images/1.png" alt="Sign up"><br>Sign up</td><td width="50%"><img src="images/2.png" alt="Log in"><br>Log in</td></tr>
+<tr><td width="50%"><img src="images/3.png" alt="New advert"><br>New advert</td><td width="50%"><img src="images/4.png" alt="My adverts"><br>My adverts</td></tr>
+<tr><td width="50%"><img src="images/6.png" alt="Profile"><br>Profile</td><td width="50%"><img src="images/7.png" alt="Update profile"><br>Update profile</td></tr>
+<tr><td width="50%"><img src="images/8.png" alt="Update advert"><br>Update advert</td><td width="50%"><img src="images/9.png" alt="Advert details"><br>Advert details</td></tr>
+</table>
 
-![8.png](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/8.png) 
-- Update Advert page.
-<hr>
-<br>
+<details>
+<summary>Two users at the same time</summary>
 
-<br>
+<table>
+<tr><td width="50%"><img src="images/10.png" alt="Two phones with different users"><br>Two phones with different users</td><td width="50%"><img src="images/11.png" alt="A new user with no adverts, next to the home page"><br>A new user with no adverts, next to the home page</td></tr>
+<tr><td width="50%"><img src="images/12.png" alt="Sharing an advert"><br>Sharing an advert</td><td width="50%"><img src="images/13.png" alt="The new advert on the home page of both phones"><br>The new advert on the home page of both phones</td></tr>
+<tr><td width="50%"><img src="images/14.png" alt="An advert and the profile of its owner"><br>An advert and the profile of its owner</td><td width="50%"><img src="images/15.png" alt="The owner changes the phone number"><br>The owner changes the phone number</td></tr>
+<tr><td width="50%"><img src="images/16.png" alt="The advert shows the new number"><br>The advert shows the new number</td></tr>
+</table>
 
-![9.png](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/9.png) 
-- Info about clicked advert which is displayed in homepage.
-<hr>
-<br>
-
-<br>
-
-![10.png](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/10.png) 
-- Different phones with different users.
-<hr>
-<br>
-
-<br>
-
-![12.png](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/11.png) 
-- New user who did not share anything. And another phone with homepage.
-<hr>
-<br>
-
-
-<br>
-
-![13.png](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/12.png) 
--  ---
-<hr>
-<br>
-
-<br>
-
-![14.png](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/13.png) 
-- after shared a advert it will display in any phone's homepage
-<hr>
-<br>
-
-<br>
-
-![15.png](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/14.png) 
-- A advert's info in a phone and a owner of advert's user's profile in a another phone 
-<hr>
-<br>
-
-<br>
-
-![16.png](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/15.png) 
-- Advert's owner's phone will change.
-<hr>
-<br>
-
-<br>
-
-![19.png](https://github.com/AhmetEminSaglik/MobilAdvertAppProject/blob/master/images/16.png) 
-- After change user profile, the contact information of owner has some differents. Here just phone number changed. 
-But after update the profil than I updated advert info too by clicked homepage and then clicked same advert. 
-
-<br>
-<br>
-I hope you enjoyed my mobil application project. Thank you for your time.
-
-
-
+</details>
